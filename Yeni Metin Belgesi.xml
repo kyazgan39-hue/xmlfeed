@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+  <product>
+    <id>100006</id>
+    <title>Krem Rengi Kutu El Çantası</title>
+    <link>https://www.tahtakaletoptanticaret.com/krem-rengi-kutu-el-cantasi-uygun</link>
+    
+    <description>
+      Krem Rengi Kutu El Çantası, minimalist tasarımı ve fonksiyonel yapısı ile günlük şıklık sunar.
+      Kutu formu sayesinde iç hacim verimli kullanılır. Altın renkli kilit detayı güvenlik ve estetik sağlar.
+      Suni deri malzemeden üretilmiştir.
+    </description>
+    
+    <brand>TTT</brand>
+    <barcode>24242453755</barcode>
+    
+    <price></price>
+    <currency>TRY</currency>
+    
+    <image>
+      https://www.tahtakaletoptanticaret.com/image/catalog/product/24242453755/kutuelcantasi.jpg
+    </image>
+    
+    <category>Çanta</category>
+    
+    <stock></stock>
+    
+    <attributes>
+      <color>Krem</color>
+      <material>Suni Deri</material>
+      <type>El Çantası</type>
+      <closure>Metal Kilit</closure>
+    </attributes>
+    
+  </product>
+</products>
